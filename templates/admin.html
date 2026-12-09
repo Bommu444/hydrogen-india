@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Admin dashboard | Hydrogen in India</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700&family=IBM+Plex+Sans:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body class="adminpage">
+  <header class="top">
+    <h1>Admin dashboard</h1>
+    <nav><a href="/">View site</a><button id="logout" class="linkbtn" hidden>Log out</button></nav>
+  </header>
+
+  <main>
+    <section id="login" hidden>
+      <h2>Log in</h2>
+      <p id="disabled" class="note" hidden>Admin is disabled. Start the container with <code>ADMIN_PASSWORD</code> set.</p>
+      <form id="loginform" class="form">
+        <label>Username <input name="username" autocomplete="username" required></label>
+        <label>Password <input name="password" type="password" autocomplete="current-password" required></label>
+        <button type="submit" class="btn">Log in</button>
+        <p class="err" id="loginerr" role="alert"></p>
+      </form>
+    </section>
+
+    <section id="dash" hidden>
+      <div class="stats" id="counts"></div>
+      <div class="tabs" id="kinds" role="group" aria-label="Content type"></div>
+      <h2 id="kindtitle"></h2>
+      <div class="toolbar"><button id="addnew" class="btn">Add new</button></div>
+      <div class="tablewrap"><table id="table"></table></div>
+
+      <form id="editform" class="form editor" hidden>
+        <h3 id="formtitle"></h3>
+        <div id="fields"></div>
+        <p class="err" id="formerr" role="alert"></p>
+        <button type="submit" class="btn">Save</button>
+        <button type="button" id="cancel" class="btn ghost">Cancel</button>
+      </form>
+    </section>
+  </main>
+  <script src="{{ url_for('static', filename='admin.js') }}"></script>
+</body>
+</html>

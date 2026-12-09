@@ -1,0 +1,64 @@
+{
+  "stations": [
+    {"name":"IOCL R&D Centre HRS","operator":"Indian Oil (IOCL)","state":"Haryana","city":"Faridabad","lat":28.3958,"lng":77.3210,"status":"operational","setting":"industrial","notes":"India's first green hydrogen dispensing facility, used for vehicle trials. Not a retail pump open to walk-in customers."},
+    {"name":"Leh Hydrogen Refuelling Station","operator":"NTPC (built by Amara Raja Infra)","state":"Ladakh","city":"Leh","lat":34.1526,"lng":77.5770,"status":"operational","setting":"city","notes":"Supports NTPC's fuel cell bus pilot in Leh. Fleet-focused, not retail."},
+    {"name":"IOCL Vadodara HRS","operator":"Indian Oil (IOCL)","state":"Gujarat","city":"Vadodara","lat":22.3700,"lng":73.1300,"status":"operational","setting":"industrial","notes":"Reported by IOCL as commissioned after Faridabad. Marker shows the refinery area; confirm the exact site."},
+    {"name":"Kochi HRS (Kerala Hydrogen Valley)","operator":"BPCL with ANERT","state":"Kerala","city":"Kochi","lat":9.9312,"lng":76.2673,"status":"planned","setting":"city","notes":"Announced under Kerala's hydrogen programme; also tied to a hydrogen VTOL aircraft MoU."},
+    {"name":"Thiruvananthapuram HRS","operator":"BPCL with ANERT","state":"Kerala","city":"Thiruvananthapuram","lat":8.5241,"lng":76.9366,"status":"planned","setting":"city","notes":"Part of the Thiruvananthapuram-Kochi pilot route."},
+    {"name":"Bayyavaram HRS, NH-16","operator":"HPCL (with Volvo)","state":"Andhra Pradesh","city":"Anakapalli","lat":17.5900,"lng":83.0500,"status":"planned","setting":"highway","notes":"Pilot route NH-16, Visakhapatnam to Bayyavaram."},
+    {"name":"HRS near Rajkot","operator":"Reliance Industries (with Ashok Leyland)","state":"Gujarat","city":"Rajkot","lat":22.3039,"lng":70.8022,"status":"planned","setting":"highway","notes":"Jamnagar-Ahmedabad pilot route. Exact site not published; marker is approximate."},
+    {"name":"HRS near Vadodara","operator":"Reliance Industries (with Ashok Leyland)","state":"Gujarat","city":"Vadodara","lat":22.3072,"lng":73.1812,"status":"planned","setting":"highway","notes":"Jamnagar-Ahmedabad pilot route. Exact site not published; marker is approximate."}
+  ],
+  "vehicles": [
+    {"name":"Toyota Mirai","maker":"Toyota Kirloskar Motor","category":"four-wheeler","tech":"Fuel cell","market":"India pilot","status":"Demonstration and research pilot","notes":"Imported and demonstrated since 2019; refuelled at the IOCL Faridabad facility. Not sold in showrooms."},
+    {"name":"Hyundai Nexo","maker":"Hyundai","category":"four-wheeler","tech":"Fuel cell","market":"India pilot","status":"Road trials with Indian Oil","notes":"First-generation Nexo has been trialled in India. Not on retail sale."},
+    {"name":"Honda CR-V e:FCEV","maker":"Honda","category":"four-wheeler","tech":"Fuel cell","market":"Global reference","status":"On sale in limited overseas markets","notes":"Plug-in fuel cell SUV shown for comparison. Not sold in India. Based on general knowledge, verify before relying on it."},
+    {"name":"Suzuki Burgman Fuel Cell","maker":"Suzuki","category":"two-wheeler","tech":"Fuel cell","market":"Global reference","status":"Japan-certified scooter, not mass-market","notes":"Shown because no hydrogen two-wheeler is sold in India. Based on general knowledge, verify before relying on it."},
+    {"name":"Tata Motors fuel cell bus","maker":"Tata Motors","category":"bus","tech":"Fuel cell","market":"India pilot","status":"Delivered to IOCL for trials","notes":"Tata built India's first hydrogen fuel cell bus with ISRO in 2013 and has since supplied buses to Indian Oil."},
+    {"name":"Tata Prima hydrogen truck","maker":"Tata Motors","category":"truck","tech":"Hydrogen ICE","market":"India pilot","status":"Trials (16 vehicles reported)","notes":"India's first hydrogen truck trials, with a range of up to about 500 km reported. Tata trials fuel cell and hydrogen ICE variants; check the variant before quoting specs."},
+    {"name":"Ashok Leyland H2-ICE truck","maker":"Ashok Leyland with Reliance","category":"truck","tech":"Hydrogen ICE","market":"India pilot","status":"20+ reported in service","notes":"Unveiled as India's first hydrogen internal combustion heavy-duty truck."},
+    {"name":"Ashok Leyland fuel cell truck and bus","maker":"Ashok Leyland","category":"truck","tech":"Fuel cell","market":"India pilot","status":"Pilot deployments","notes":"Three fuel cell trucks supplied to Adani; fuel cell buses planned for NTPC in Delhi and Leh."},
+    {"name":"Volvo hydrogen truck","maker":"Volvo","category":"truck","tech":"Fuel cell","market":"India pilot","status":"Pilot with HPCL","notes":"Part of the second-round pilot on the Visakhapatnam corridor."}
+  ],
+  "plants": [
+    {"name":"IOCL Panipat green hydrogen unit","operator":"Indian Oil (IOCL)","state":"Haryana","lat":29.3909,"lng":76.9635,"status":"under construction","notes":"IOCL R&D director says completion is on track for December 2027."},
+    {"name":"Kakinada green hydrogen and ammonia hub","operator":"AM Green (Greenko group)","state":"Andhra Pradesh","lat":16.9891,"lng":82.2475,"status":"under development","notes":"Large export-oriented green ammonia project. Check the operator for current milestones."},
+    {"name":"NTPC Kawas green hydrogen blending pilot","operator":"NTPC","state":"Gujarat","lat":21.0700,"lng":72.6600,"status":"pilot","notes":"Green hydrogen blended into piped gas for city gas networks. Location approximate."},
+    {"name":"NTPC Leh green hydrogen mobility project","operator":"NTPC","state":"Ladakh","lat":34.1600,"lng":77.5800,"status":"pilot","notes":"Produces hydrogen for the Leh fuel cell bus pilot. Location approximate."}
+  ],
+  "mobility": [
+    {"title":"Delhi - Agra","route":"Delhi to Agra","operators":"Pilot round 1","vehicles":"Fuel cell and hydrogen ICE buses and trucks","status":"pilot","notes":"One of the 10 round-1 routes announced under the Green Hydrogen Mission.","lat1":28.6139,"lng1":77.2090,"lat2":27.1767,"lng2":78.0081},
+    {"title":"Pune - Mumbai","route":"Pune to Mumbai","operators":"Pilot round 1","vehicles":"Fuel cell and hydrogen ICE vehicles","status":"pilot","notes":"Round-1 corridor.","lat1":18.5204,"lng1":73.8567,"lat2":19.0760,"lng2":72.8777},
+    {"title":"Ahmedabad - Surat","route":"Ahmedabad to Surat","operators":"Pilot round 1","vehicles":"Fuel cell and hydrogen ICE vehicles","status":"pilot","notes":"Round-1 corridor.","lat1":23.0225,"lng1":72.5714,"lat2":21.1702,"lng2":72.8311},
+    {"title":"Jamnagar - Ahmedabad","route":"Jamnagar to Ahmedabad via Rajkot and Vadodara","operators":"Reliance Industries and Ashok Leyland","vehicles":"Hydrogen trucks","status":"planned","notes":"Refuelling stations planned near Rajkot and Vadodara.","lat1":22.4707,"lng1":70.0577,"lat2":23.0225,"lng2":72.5714},
+    {"title":"Visakhapatnam - Bayyavaram (NH-16)","route":"NH-16","operators":"HPCL and Volvo","vehicles":"Hydrogen trucks","status":"planned","notes":"Refuelling station at Bayyavaram, Anakapalli.","lat1":17.6868,"lng1":83.2185,"lat2":17.5900,"lng2":83.0500},
+    {"title":"Thiruvananthapuram - Kochi","route":"Thiruvananthapuram to Kochi, and Kochi Edappally","operators":"ANERT and BPCL","vehicles":"Hydrogen buses","status":"planned","notes":"Stations planned at both cities under the Kerala hydrogen programme.","lat1":8.5241,"lng1":76.9366,"lat2":9.9312,"lng2":76.2673},
+    {"title":"Leh fuel cell buses","route":"Leh, Ladakh","operators":"NTPC","vehicles":"Fuel cell buses","status":"operating","notes":"High-altitude pilot supported by the Leh refuelling station."}
+  ],
+  "industrial": [
+    {"title":"Refineries","text":"Hydrogen is already used to remove sulphur from fuels. Refiners are replacing fossil-based hydrogen with green hydrogen.","examples":"IOCL Panipat"},
+    {"title":"Fertiliser and ammonia","text":"Ammonia and urea plants are the largest hydrogen users in India. Green ammonia is the main domestic and export opportunity.","examples":"Kakinada hub"},
+    {"title":"Steel","text":"Hydrogen can replace coal in direct reduced iron and can be injected into blast furnaces.","examples":"Tata Steel and JSW pilots"},
+    {"title":"City gas blending","text":"Hydrogen is blended into piped gas for households and industry.","examples":"NTPC Kawas, Gujarat"},
+    {"title":"Heavy transport and ports","text":"Long-haul trucks, buses, ports and eventually shipping and aviation fuels, which is where the refuelling pilots focus.","examples":"Round 1 and 2 pilots"}
+  ],
+  "schemes": [
+    {"title":"National Green Hydrogen Mission (NGHM)","type":"scheme","text":"Launched in 2023. It targets 5 million tonnes of green hydrogen production a year by 2030 and funds the mobility pilots.","amount":"About ₹19,744 crore outlay"},
+    {"title":"SIGHT incentives","type":"subsidy","text":"Strategic Interventions for Green Hydrogen Transition pays incentives for electrolyser manufacturing and for green hydrogen production. Awardees include Greenko-John Cockerill, Adani New Industries, L&T Electrolysers, Advait GreenEnergy, Matrix Gas and Renewables, and Homihydrogen.","amount":"About ₹17,490 crore"},
+    {"title":"Mobility pilots, round 1","type":"scheme","text":"37 vehicles (15 fuel cell and 22 hydrogen ICE) on 10 routes with 9 to 10 refuelling stations.","amount":"About ₹208 crore"},
+    {"title":"Mobility pilots, round 2 (2026)","type":"scheme","text":"12 pilot projects in total: 70 vehicles (39 fuel cell, 31 hydrogen ICE), 16 refuelling stations and 21 routes.","amount":"₹410.77 crore"},
+    {"title":"GST cut on fuel cell vehicles","type":"subsidy","text":"The 2025 GST rationalisation lowered the rate on fuel cell vehicles; reports put the cut at up to 7 percentage points.","amount":"Up to 7 points lower GST"},
+    {"title":"Hydrogen valleys and hubs","type":"scheme","text":"Hydrogen Valley Innovation Clusters and port-based hubs support local production, storage and use. Kerala runs a valley programme with BPCL and ANERT.","amount":""},
+    {"title":"2030 targets (reported)","type":"target","text":"Over 1,000 hydrogen buses and trucks and roughly 100 refuelling stations by 2030 are reported targets, not legal commitments.","amount":""},
+    {"title":"No consumer purchase subsidy yet","type":"note","text":"Support today goes to fleet pilots, producers and manufacturers. There is no direct purchase subsidy for private buyers of hydrogen vehicles, and none are on sale to them.","amount":""}
+  ],
+  "awareness": [
+    {"title":"How a hydrogen fuel cell vehicle works","topic":"basics","text":"Hydrogen from an on-board tank meets oxygen from the air inside a fuel cell. The reaction makes electricity for the motor, with water as the only tailpipe emission. Refuelling takes a few minutes, similar to petrol or CNG."},
+    {"title":"Grey, blue and green hydrogen","topic":"basics","text":"Grey hydrogen comes from natural gas and releases CO2. Blue hydrogen is the same but captures part of the CO2. Green hydrogen is made by splitting water with renewable electricity, and it is what India's mission targets."},
+    {"title":"Is hydrogen safe?","topic":"safety","text":"Hydrogen is lighter than air and disperses quickly outdoors, but it burns easily, so stations use certified high-pressure storage, leak sensors and trained staff. Vehicle tanks are built to pass crash and fire tests."},
+    {"title":"Why green hydrogen matters","topic":"sustainability","text":"A hydrogen vehicle is only as clean as its fuel. With green hydrogen, trucks and buses can cut diesel use and emissions on long routes where batteries are heavy."},
+    {"title":"Why trucks and buses first","topic":"sustainability","text":"Heavy vehicles run on fixed routes, so a few stations can serve a whole fleet. Cars and two-wheelers need many stations to be practical, which is why battery-electric models lead there."},
+    {"title":"Myth: hydrogen cars are on sale in India","topic":"myths","text":"Not yet. Cars such as the Mirai and Nexo are in trials only, and no hydrogen two-wheeler is sold in India."},
+    {"title":"Myth: hydrogen is always clean","topic":"myths","text":"Most hydrogen today is grey. The benefit depends on how the hydrogen is made."}
+  ]
+}

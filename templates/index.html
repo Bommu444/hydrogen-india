@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>H2 India: hydrogen refuelling stations, vehicles and policy</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700&family=IBM+Plex+Sans:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <header class="top">
+    <h1>Hydrogen in India</h1>
+    <nav>
+      <a href="#locator">Station locator</a><a href="#vehicles">Vehicles</a><a href="#production">Production</a>
+      <a href="#mobility">Mobility</a><a href="#industry">Industry</a><a href="#government">Government</a>
+      <a href="#awareness">Awareness</a><a href="/admin" class="adminlink">Admin</a>
+    </nav>
+  </header>
+
+  <p class="reality">India has no retail hydrogen pump open to the general public yet. Stations serve research and fleet pilots, and no hydrogen car or two-wheeler is on sale to consumers.</p>
+
+  <section id="locator" class="mapwrap" aria-label="Station locator">
+    <aside class="panel">
+      <div class="filters">
+        <label>Status
+          <select id="f-status"><option value="all">All</option><option value="operational">Operational</option><option value="planned">Planned or funded</option></select>
+        </label>
+        <label>Location type
+          <select id="f-setting"><option value="all">All</option><option value="highway">Highway</option><option value="city">City</option><option value="industrial">Industrial or R&amp;D site</option></select>
+        </label>
+        <label>State
+          <select id="f-state"><option value="all">All</option></select>
+        </label>
+        <label class="check"><input type="checkbox" id="f-plants"> Show production plants</label>
+        <label class="check"><input type="checkbox" id="f-corr" checked> Show pilot corridors</label>
+      </div>
+      <p class="count" id="count"></p>
+      <ul id="list" class="list"></ul>
+      <p class="legend"><span class="dot op"></span>Operational <span class="dot pl"></span>Planned <span class="dot pr"></span>Plant</p>
+    </aside>
+    <div id="leaflet"></div>
+  </section>
+
+  <main>
+    <section class="stats" id="stats"></section>
+
+    <section id="vehicles">
+      <h2>Hydrogen-powered vehicle showcase</h2>
+      <div class="tabs" id="vtabs" role="group" aria-label="Vehicle category">
+        <button data-cat="all" class="on">All</button>
+        <button data-cat="four-wheeler">Four-wheelers</button>
+        <button data-cat="two-wheeler">Two-wheelers</button>
+        <button data-cat="bus">Buses</button>
+        <button data-cat="truck">Trucks</button>
+      </div>
+      <p class="note" id="vnote" hidden></p>
+      <div class="grid" id="vgrid"></div>
+    </section>
+
+    <section id="production"><h2>Hydrogen production plants</h2><div class="grid" id="pgrid"></div></section>
+    <section id="mobility"><h2>Hydrogen mobility and transportation</h2><div class="grid" id="mgrid"></div></section>
+    <section id="industry"><h2>Industrial hydrogen applications</h2><div class="grid" id="igrid"></div></section>
+    <section id="government"><h2>Government initiatives and subsidies</h2><div class="grid" id="sgrid"></div></section>
+
+    <section id="awareness">
+      <h2>Hydrogen awareness and sustainability</h2>
+      <div class="tabs" id="atabs" role="group" aria-label="Topic">
+        <button data-topic="all" class="on">All</button><button data-topic="basics">Basics</button>
+        <button data-topic="safety">Safety</button><button data-topic="sustainability">Sustainability</button><button data-topic="myths">Myths</button>
+      </div>
+      <div class="grid" id="agrid"></div>
+    </section>
+
+    <section class="sources">
+      <h2>Sources and data notes</h2>
+      <p>Compiled December 2026 from public reports. Marker positions are approximate and plans change, so confirm with the operator before travelling. Administrators can correct or add entries from the <a href="/admin">admin dashboard</a>.</p>
+      <ul>
+        <li><a href="https://www.pv-magazine-india.com/2026/08/03/the-hydrogen-stream-india-awards-12-green-hydrogen-mobility-pilots-with-inr-410-77-crore-support/" target="_blank" rel="noopener">PV Magazine India: 12 green hydrogen mobility pilots</a></li>
+        <li><a href="https://nghm.mnre.gov.in/admin/uploads/174110589023911Press%20Release_PIB_H2_fuelled_buses_trucks.pdf" target="_blank" rel="noopener">PIB / NGHM: first round of pilots</a></li>
+        <li><a href="https://www.gasworld.com/story/amara-raja-inaugurates-indias-first-hydrogen-refuelling-station/2241795.article/" target="_blank" rel="noopener">gasworld: Leh refuelling station</a></li>
+        <li><a href="https://www.indianchemicalnews.com/interviews/panipat-green-hydrogen-unit-on-track-for-december-2027-completion-dr-alok-sharma-director-rd-iocl-551" target="_blank" rel="noopener">Indian Chemical News: IOCL hydrogen plans</a></li>
+        <li><a href="https://www.electrive.com/2025/09/22/india-makes-fuel-cell-vehicles-cheaper-as-part-of-tax-reform" target="_blank" rel="noopener">electrive: GST cut on fuel cell vehicles</a></li>
+        <li><a href="https://eparlib.sansad.in/bitstream/123456789/3016255/1/AU669_KMk7i8.pdf" target="_blank" rel="noopener">Lok Sabha reply on hydrogen pilots and routes</a></li>
+      </ul>
+    </section>
+  </main>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
+  <script src="{{ url_for('static', filename='app.js') }}"></script>
+</body>
+</html>
