@@ -89,6 +89,5 @@
   "memory": "3072",
   "registeredAt": "2026-12-09T09:06:33.457Z",
   "registeredBy": "arn:aws:iam::850995567794:root",
-  "enableFaultInjection": false,
   "tags": []
 }
