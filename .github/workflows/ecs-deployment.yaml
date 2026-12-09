@@ -1,0 +1,56 @@
+name: ECS Deployment
+
+on:
+  push:
+    branches:
+      - main
+
+env:
+  ECR_REPOSITORY: ganesh-ecsproject
+  ECS_SERVICE: sample-hydrogen-india         # set this to your Amazon ECS service name
+  ECS_CLUSTER: Ganesh-cluster                # set this to your Amazon ECS cluster name
+  ECS_TASK_DEFINITION: sample-hydrogen-india.json  # set this to the path to your Amazon ECS task definition
+  CONTAINER_NAME: Ganesh-hydrogen-india
+
+jobs:
+  
+  buildanddeploy:
+    runs-on: ubuntu-latest
+    steps:
+
+      - uses: actions/checkout@v6
+
+      - name: Configure AWS Credentials
+        uses: aws-actions/configure-aws-credentials@v6.3.0
+        with:
+          aws-access-key-id: ${{ secrets.AWS_ACCESS_KEY_ID }}
+          aws-secret-access-key: ${{ secrets.AWS_SECRET_ACCESS_KEY }}
+          aws-region: us-west-2
+
+      - name: Login to Amazon ECR
+        id: ecr
+        uses: aws-actions/amazon-ecr-login@v2
+            
+      - name: Build and push
+        id: build-image
+        uses: docker/build-push-action@v6
+        with:
+          push: true
+          provenance: false 
+          tags: ${{ steps.ecr.outputs.registry }}/${{ env.ECR_REPOSITORY }}:${{ github.sha }}
+  
+      - name: Fill in the new image ID in the Amazon ECS task definition
+        id: task-def
+        uses: aws-actions/amazon-ecs-render-task-definition@c804dfbdd57f713b6c079302a4c01db7017a36fc
+        with:
+          task-definition: ${{ env.ECS_TASK_DEFINITION }}
+          container-name: ${{ env.CONTAINER_NAME }}
+          image: ${{ steps.ecr.outputs.registry }}/${{ env.ECR_REPOSITORY }}:${{ github.sha }}
+
+      - name: Deploy Amazon ECS task definition
+        uses: aws-actions/amazon-ecs-deploy-task-definition@df9643053eda01f169e64a0e60233aacca83799a
+        with:
+          task-definition: ${{ steps.task-def.outputs.task-definition }}
+          service: ${{ env.ECS_SERVICE }}
+          cluster: ${{ env.ECS_CLUSTER }}
+          wait-for-service-stability: true
